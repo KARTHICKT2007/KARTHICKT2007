@@ -44,7 +44,7 @@ I enjoy building modern, responsive websites and exploring new technologies. I'm
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="[YOUR_PROFILE_IMAGE_URL]" width="190" alt="Karthick Profile">
+<img src="Karthi.jpeg" width="190" alt="Karthick Profile">
 
 **Karthick**
 
