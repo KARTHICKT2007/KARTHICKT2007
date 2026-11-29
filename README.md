@@ -7,23 +7,21 @@
 <h1 align="center">Hey there, I'm Karthick 👋</h1>
 
 <h3 align="center">💻 Aspiring Full-Stack Developer | B.Sc. Computer Science Student</h3>
+
+  ---snake--
+
 <!-- CONTRIBUTION SNAKE -->
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake-dark.svg">
-
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake.svg">
-
-    <img
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake.svg"
-      width="100%">
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
+
+  ---snake---
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Aspiring+Full-Stack+Developer;React+%7C+JavaScript+%7C+SQL;Building+Creative+Digital+Experiences;Learning+%2C+Building+%26+Growing+%F0%9F%9A%80" alt="Typing SVG">
 </p>
