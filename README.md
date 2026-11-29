@@ -175,33 +175,25 @@ jobs:
 
 ---
 
-<h2 align="center">🌐 Connect With Me</h2>
+ <h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
   <a href="https://github.com/KARTHICKT2007">
-    <img src="https://img.shields.io/badge/GitHub-3B82F6?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/karthick-thilagar-257a90375/">
-    <img src="https://img.shields.io/badge/LinkedIn-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://img.shields.io/badge/LinkedIn-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="[YOUR_INSTAGRAM_URL]">
-    <img src="https://img.shields.io/badge/Instagram-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white">
+  <a href="https://www.instagram.com/karthixk._18/">
+    <img src="https://img.shields.io/badge/Instagram-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
-  <a href="[YOUR_X_URL]">
-    <img src="https://img.shields.io/badge/X-3B82F6?style=for-the-badge&logo=x&logoColor=white">
+  <a href="https://x.com/KARTHICKT_18">
+    <img src="https://img.shields.io/badge/X-3B82F6?style=for-the-badge&logo=x&logoColor=white" alt="X">
   </a>
-  <a href="[YOUR_TIKTOK_URL]">
-    <img src="https://img.shields.io/badge/TikTok-8B5CF6?style=for-the-badge&logo=tiktok&logoColor=white">
-  </a>
-  <a href="[YOUR_YOUTUBE_URL]">
-    <img src="https://img.shields.io/badge/YouTube-3B82F6?style=for-the-badge&logo=youtube&logoColor=white">
-  </a>
-  <a href="mailto:[YOUR_EMAIL]">
-    <img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white">
+  <a href="mailto:karthickt6190@gmail.com">
+    <img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
-
----
 
 <h2 align="center">💜 Keep Learning. Keep Building.</h2>
 
