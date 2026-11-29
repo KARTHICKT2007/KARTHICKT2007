@@ -10,16 +10,25 @@
 
   ---snake--
 
+
 <!-- CONTRIBUTION SNAKE -->
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake.svg">
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake.svg"
+      width="100%">
+  </picture>
 </p>
+
 
   ---snake---
 <p align="center">
