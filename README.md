@@ -1,195 +1,220 @@
- <!-- ═══════════════ BANNER ═══════════════ -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071A2F,50:075985,100:06B6D4&text=KARTHICK&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=Aspiring%20Full-Stack%20Developer&descSize=18&descAlignY=60" />
-</div>
+ <!-- KARTHICK | BLUE-PURPLE GITHUB PROFILE -->
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080710,50:241536,100:3B82F6&height=180&section=header&text=KARTHICK&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20DEVELOPER&descSize=16&descAlignY=60" alt="Karthick Banner">
+</p>
 
 <h1 align="center">Hey there, I'm Karthick 👋</h1>
 
-<div align="center">
+<h3 align="center">💻 Aspiring Full-Stack Developer | B.Sc. Computer Science Student</h3>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=55&lines=Aspiring+Full-Stack+Developer+%F0%9F%92%BB;B.Sc+Computer+Science+Student+%F0%9F%8E%93;Learning+React+and+Modern+Web+Development;Building+Projects+and+Growing+Every+Day+%E2%9C%A8" alt="Typing SVG" />
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Aspiring+Full-Stack+Developer;React+%7C+JavaScript+%7C+SQL;Building+Creative+Digital+Experiences;Learning+%2C+Building+%26+Growing+%F0%9F%9A%80" alt="Typing SVG">
+</p>
 
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KARTHICKT2007&label=PROFILE+VIEWS&color=3B82F6&style=for-the-badge">
+  <img src="https://img.shields.io/github/followers/KARTHICKT2007?label=FOLLOWERS&style=for-the-badge&color=60A5FA&labelColor=080710">
+  <img src="https://img.shields.io/github/stars/KARTHICKT2007?label=STARS&style=for-the-badge&color=8B5CF6&labelColor=080710">
+</p>
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Developer-Full--Stack-0284C7?style=for-the-badge&logo=code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Location-Tamil%20Nadu-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=KARTHICKT2007&style=for-the-badge&color=0284C7&label=PROFILE+VIEWS"/>
-
-</div>
-
-<br>
-
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
+---
 
 <h2 align="center">👨‍💻 About Me</h2>
 
-<p align="center">
-  I'm <b>Karthick</b>, an aspiring Full-Stack Developer and B.Sc Computer Science student from Tamil Nadu, India.
-</p>
+<table align="center" border="0">
+<tr>
+<td width="65%" valign="middle">
 
-- 🎓 Currently pursuing B.Sc Computer Science.
-- 💻 Interested in Full-Stack Web Development.
-- 🌱 Currently learning React.js and modern JavaScript.
-- 🔭 Building personal projects and improving my development skills.
-- 🚀 Interested in creating responsive and user-friendly websites.
-- 🎯 Goal: Become a professional Full-Stack Developer.
-- 📸 Hobbies: Photography, photo editing, cricket and travelling.
+### Hello! I'm Karthick 🚀
 
-<br>
+I'm a Computer Science student and aspiring Full-Stack Developer from Tamil Nadu, India.
 
-<!-- ═══════════════ TECH STACK ═══════════════ -->
+I enjoy building modern, responsive websites and exploring new technologies. I'm passionate about frontend development, React, UI design and creating practical digital solutions.
+
+- 🎓 B.Sc. Computer Science Student
+- 💻 Aspiring Full-Stack Developer
+- 🌱 Currently learning React.js
+- ⚡ Interested in Web Development & UI/UX
+- ☁️ Exploring Cloud Technologies
+- 🚀 Building creative web applications
+- 🎯 Goal: Become a professional Software Developer
+- 📸 Hobbies: Cricket, photography & travelling
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="[YOUR_PROFILE_IMAGE_URL]" width="190" alt="Karthick Profile">
+
+**Karthick**
+
+Full-Stack Developer
+
+Tamil Nadu, India 🇮🇳
+
+<a href="https://portfolio-self-ten-70.vercel.app/">My Portfolio ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
 
 <h2 align="center">🛠️ Tech Stack & Technologies</h2>
 
-<h3 align="center">Frontend Development</h3>
+<p align="center"><b>Frontend Development</b></p>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark"/>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,bootstrap&theme=dark" alt="Frontend Skills">
+</p>
 
-<h3 align="center">Database & Cloud</h3>
+<p align="center"><b>Backend & Database</b></p>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=mysql,oracle&theme=dark"/>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql&theme=dark" alt="Backend Skills">
+</p>
 
-<h3 align="center">Tools & Platforms</h3>
+<p align="center"><b>Cloud & Development Tools</b></p>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=oracle,git,github,vscode,vercel&theme=dark" alt="Development Tools">
+</p>
 
-<br>
-
-<!-- ═══════════════ CURRENT FOCUS ═══════════════ -->
-
-<h2 align="center">🎯 Current Learning Journey</h2>
-
-<div align="center">
-
-| Technology | Focus |
-|:---|:---|
-| HTML5 | Semantic Web Structure |
-| CSS3 | Responsive Web Design |
-| JavaScript | Programming Fundamentals |
-| React.js | Components, Props, Hooks |
-| SQL | Database Management |
-| Git & GitHub | Version Control |
-
-</div>
-
-<br>
-
-<!-- ═══════════════ PROJECTS ═══════════════ -->
+---
 
 <h2 align="center">🚀 Featured Projects</h2>
 
-<div align="center">
+<p align="center">
+  <a href="https://portfolio-self-ten-70.vercel.app/">
+    <img src="https://img.shields.io/badge/Personal_Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white">
+  </a>
+  <a href="https://github.com/KARTHICKT2007?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
 
-<a href="https://portfolio-self-ten-70.vercel.app/">
-<img src="https://img.shields.io/badge/Personal%20Portfolio-Visit%20Website-0284C7?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+| Project | Description | Technology |
+|---|---|---|
+| Personal Portfolio | Personal developer portfolio | React, CSS, JavaScript |
+| Weather Application | Weather information using an API | JavaScript, API |
+| Calculator App | Interactive calculator | HTML, CSS, JavaScript |
+| Music Application | Modern music player interface | React, JavaScript |
+| AI Health Risk Prediction | Academic AI/ML project | Python, Machine Learning |
 
-</div>
+<p align="center">
+  <a href="https://github.com/KARTHICKT2007?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-3B82F6?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
 
-- **Personal Portfolio** – A modern portfolio showcasing my skills, projects and achievements.
-- **Weather Application** – Weather information using API integration.
-- **Calculator Application** – A simple interactive calculator.
-- **React Projects** – Exploring React components and modern frontend development.
-
-<br>
-
-<!-- ═══════════════ GITHUB STATS ═══════════════ -->
+---
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
-<div align="center">
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=KARTHICKT2007&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=080710&title_color=60A5FA&icon_color=8B5CF6&text_color=FFFFFF" alt="GitHub Stats">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KARTHICKT2007&layout=compact&hide_border=true&bg_color=080710&title_color=60A5FA&text_color=FFFFFF" alt="Top Languages">
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KARTHICKT2007&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=0EA5E9&text_color=94A3B8&rank_icon=github"/>
+---
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KARTHICKT2007&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8"/>
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
 
-</div>
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=KARTHICKT2007&theme=dark&hide_border=true&background=080710&stroke=3B82F6&ring=8B5CF6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=60A5FA&dates=FFFFFF" alt="GitHub Streak">
+</p>
 
-<br>
+---
 
-<div align="center">
+<h2 align="center">📈 Contribution Activity</h2>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=KARTHICKT2007&theme=transparent&hide_border=true&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8"/>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=KARTHICKT2007&bg_color=080710&color=60A5FA&line=8B5CF6&point=3B82F6&area=true&hide_border=true" alt="GitHub Activity Graph">
+</p>
 
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KARTHICKT2007&bg_color=071A2F&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&radius=10"/>
-
-</div>
-
-<br>
-
-<!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
+---
 
 <h2 align="center">🐍 Contribution Snake</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake">
+</p>
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake.svg">
-<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake.svg" />
-</picture>
+<!--
+CREATE THIS FILE:
+.github/workflows/snake.yml
 
-</div>
+name: Generate Contribution Snake
 
-<br>
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
 
-<!-- ═══════════════ CONNECT ═══════════════ -->
+permissions:
+  contents: write
 
-<h2 align="center">🌐 Let's Connect</h2>
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
 
-<div align="center">
+      - name: Deploy Snake
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+-->
 
-<a href="https://www.linkedin.com/in/karthick-thilagar-257a90375">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+---
 
-<a href="https://github.com/KARTHICKT2007">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+ <h2 align="center">🌐 Connect With Me</h2>
 
-<a href="https://x.com/KARTHICKT_18">
-<img src="https://img.shields.io/badge/X-0284C7?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://github.com/KARTHICKT2007">
+    <img src="https://img.shields.io/badge/GitHub-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/karthick-thilagar-257a90375/">
+    <img src="https://img.shields.io/badge/LinkedIn-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.instagram.com/karthixk._18/">
+    <img src="https://img.shields.io/badge/Instagram-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://x.com/KARTHICKT_18">
+    <img src="https://img.shields.io/badge/X-3B82F6?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="mailto:karthickt6190@gmail.com">
+    <img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
-<a href="https://www.instagram.com/karthixk._18/">
-<img src="https://img.shields.io/badge/Instagram-0891B2?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+---
 
-<a href="mailto:karthickt6190@gmail.com">
-<img src="https://img.shields.io/badge/Email-0369A1?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<h2 align="center">💜 Keep Learning. Keep Building.</h2>
 
-<a href="https://portfolio-self-ten-70.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<p align="center">
+  <i>"Turning ideas into reality, one line of code at a time."</i>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://portfolio-self-ten-70.vercel.app/">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white">
+  </a>
+</p>
 
-<br>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:8B5CF6,100:60A5FA&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=25&fontColor=FFFFFF&animation=twinkling&fontAlignY=65" width="100%" alt="Blue Purple Footer">
+</p>
 
-<div align="center">
+<p align="center">
+  <sub>💜 Designed & Developed by Karthick | © 2026</sub>
+</p>
 
-### 💙 Thanks for visiting my profile!
-
-*Keep Learning • Keep Building • Keep Growing*
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:075985,100:06B6D4&height=120&section=footer"/>
-
+<!-- END OF README --> 
