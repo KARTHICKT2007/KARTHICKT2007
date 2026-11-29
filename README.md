@@ -8,7 +8,6 @@
 
 <h3 align="center">💻 Aspiring Full-Stack Developer | B.Sc. Computer Science Student</h3>
 
-  ---snake--
 
 
 <!-- CONTRIBUTION SNAKE -->
@@ -29,8 +28,8 @@
   </picture>
 </p>
 
+<!-- CONTRIBUTION SNAKE -->
 
-  ---snake---
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Aspiring+Full-Stack+Developer;React+%7C+JavaScript+%7C+SQL;Building+Creative+Digital+Experiences;Learning+%2C+Building+%26+Growing+%F0%9F%9A%80" alt="Typing SVG">
 </p>
