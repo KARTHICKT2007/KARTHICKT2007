@@ -11,22 +11,17 @@
 
 
 <!-- CONTRIBUTION SNAKE -->
+
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake-dark.svg">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake.svg">
-    <img
-      alt="GitHub Contribution Snake Animation"
-      src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake.svg"
-      width="100%">
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
+
 
 <!-- CONTRIBUTION SNAKE -->
 
@@ -145,55 +140,6 @@ Tamil Nadu, India 🇮🇳
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=KARTHICKT2007&theme=dark&hide_border=true&background=080710&stroke=3B82F6&ring=8B5CF6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=60A5FA&dates=FFFFFF" alt="GitHub Streak">
 </p>
-
----
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=KARTHICKT2007&bg_color=080710&color=60A5FA&line=8B5CF6&point=3B82F6&area=true&hide_border=true" alt="GitHub Activity Graph">
-</p>
-
----
-
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake">
-</p>
-
-<!--
-CREATE THIS FILE:
-.github/workflows/snake.yml
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-
-      - name: Deploy Snake
-        uses: peaceiris/actions-gh-pages@v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
--->
 
 ---
 
