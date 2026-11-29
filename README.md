@@ -11,7 +11,18 @@
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake-dark.svg">
+
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake.svg">
+
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/KARTHICKT2007/KARTHICKT2007/output/github-snake.svg"
+      width="100%">
+  </picture>
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Aspiring+Full-Stack+Developer;React+%7C+JavaScript+%7C+SQL;Building+Creative+Digital+Experiences;Learning+%2C+Building+%26+Growing+%F0%9F%9A%80" alt="Typing SVG">
